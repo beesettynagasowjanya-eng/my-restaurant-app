@@ -1,0 +1,13 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  color: #ffffff;
+  font-family: "Arial", sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* better text rendering */
+* {
+  box-sizing: border-box;
+}
