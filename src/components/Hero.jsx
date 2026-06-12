@@ -4,7 +4,10 @@ function Hero() {
       <h1>Welcome to Foodie Heaven 🍽️</h1>
       <p>Delicious food delivered with love ❤️</p>
 
-      <button style={styles.button}>
+      <button
+        style={styles.button}
+        onClick={() => alert("Order placed 🍕")}
+      >
         Order Now
       </button>
     </section>
